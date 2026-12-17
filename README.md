@@ -1,4 +1,4 @@
-# Hi, I'm Daniele 👋
+# Hi, I'm Daniele
 
 Full-stack engineer based in Berlin. M.Sc. in Computer Science and Engineering from Politecnico di Milano.
 
