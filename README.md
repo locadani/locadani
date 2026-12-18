@@ -12,12 +12,12 @@ Full-stack engineer based in Berlin. M.Sc. in Computer Science and Engineering f
 
 - **Languages:** TypeScript, Rust, Python, C#, Java, C++
 - **Front end:** React, Next.js, Tailwind
-- **Back end and data:** .NET / ASP.NET Core, Axum, PostgreSQL, MongoDB, Supabase
+- **Back end and data:** .NET / ASP.NET Core, Axum, PostgreSQL, MongoDB, Supabase, Apache Spark, Kafka
 - **Cloud and delivery:** Docker, GitHub Actions, Railway, Azure (Bicep)
 - **AI:** OpenAI APIs, retrieval-augmented agents, PyTorch, Claude Code
 
 ## Personal projects
 
-- **[AInki](https://github.com/locadani/AInki)**: a self-hosted, multi-user spaced repetition app, so I can add flashcards from anywhere, not only from the desktop Anki.
+- **[AInki](https://github.com/locadani/AInki)**: a multi-user spaced repetition app, so I can add flashcards from anywhere, not only from the desktop Anki.
 - **[whichride](https://github.com/locadani/whichride)**: compares what a trip costs across carsharing services in Berlin, including your own discounts.
 - **[smoke-tracker](https://github.com/locadani/smoke-tracker)**: an installable web app (PWA) that logs cigarette smoke drifting in from neighbours, building a tamper-evident record that can support a formal complaint.
